@@ -652,6 +652,24 @@ Key Features
 - Export to GLB, URDF, USD, IFC, OBJ, and STL
 - Hugging Face datasets of sand3d programs across five 3D object sources
 
+#### Sculta
+
+https://github.com/wrong-nebula/sculta
+
+A compact pure-Rust polyhedral modeling engine built for AI agents, shipping a CLI, a WASM build, an MCP server, and an agent skill.
+
+Key Features
+
+- Declarative `Sculta-Pipe` language with semantic edge/face selectors instead of fragile vertex indices
+- Manifold polygon-mesh CSG kernel: booleans, bevel, shell, subsurf, loft, sweep, thread, and linear/radial patterns
+- ~0.8 MB zero-import WASM module and ~1.7 MB native binaries that run on edge runtimes, serverless, and air-gapped sandboxes
+- MCP server with four tools (`eval`, `inspect`, `tx`, `export`) and token-lean, delta-first responses
+- Zero-GPU studio PNG renders and dimensioned SVG technical blueprints
+- Import `.glb`, `.obj`, `.stl`; export `.glb`, `.3mf`, `.stl`, `.obj`, `.svg`, `.step`
+- `SKILL.md`, `AGENTS.md`, and a GBNF grammar for constrained decoding
+
+Note: Sculta is a polygon-mesh modeling engine rather than a parametric B-Rep CAD kernel; its STEP export lifts analytic surfaces from mesh topology and falls back to faceted solids on untagged or deformed meshes.
+
 ---
 
 ## 📏 CAD Benchmarks & Evaluation
